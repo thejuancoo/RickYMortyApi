@@ -1,7 +1,9 @@
-import { View } from "react-native"
+import { View, Text } from "react-native"
 
 export default function Episodies() {
   return (
-    <View>Episodies</View>
+    <View>
+        <Text>Episodies</Text>
+    </View>
   )
 }

@@ -1,7 +1,9 @@
-import { View } from "react-native/types_generated/index"
+import { View, Text } from "react-native"
 
 export default function Home() {
   return (
-    <View>Home</View>
+    <View>
+      <Text>Home</Text>
+    </View>
   )
 }

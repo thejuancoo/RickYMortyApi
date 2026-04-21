@@ -1,7 +1,9 @@
-import { View } from "react-native"
+import { View, Text } from "react-native"
 
 export default function Location() {
   return (
-    <View>Location</View>
+    <View>
+        <Text>Location</Text>
+    </View>
   )
 }

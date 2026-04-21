@@ -1,7 +1,9 @@
-import { View } from "react-native"
+import { View, Text } from "react-native"
 
 export default function Settings() {
   return (
-    <View>Settings</View>
+    <View>
+      <Text>Settinga</Text>
+    </View>
   )
 }
