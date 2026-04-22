@@ -9,11 +9,15 @@ const Tab = createBottomTabNavigator()
 
 export default function Navigation() {
   return (
-    <Tab.Navigator>
-      <Tab.Screen name="Home" component={Home} />
-      <Tab.Screen name="Episodies" component={Episodies} />
-      <Tab.Screen name="Location" component={Location} />
-      <Tab.Screen name="Settings" component={Settings} />
+    <Tab.Navigator
+        screenOptions={{
+            headerShown: false
+        }}
+    >
+      <Tab.Screen name="Inicio" component={Home} />
+      <Tab.Screen name="Episodios" component={Episodies} />
+      <Tab.Screen name="Locación" component={Location} />
+      <Tab.Screen name="Configuración" component={Settings} />
     </Tab.Navigator>
   )
 }
